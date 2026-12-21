@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>SIMGlobe_Mail QR</title>
         <item>
-            <title>2.0.102</title>
-            <pubDate>Mon, 21 Dec 2026 09:24:29 +0700</pubDate>
-            <sparkle:version>2.0.102</sparkle:version>
-            <sparkle:shortVersionString>2.0.102</sparkle:shortVersionString>
+            <title>2.0.103</title>
+            <pubDate>Mon, 21 Dec 2026 10:28:28 +0700</pubDate>
+            <sparkle:version>2.0.103</sparkle:version>
+            <sparkle:shortVersionString>2.0.103</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/Atu96/simglobe-releases/releases/download/v2.0.102/SIMGlobe_Mail_QR_v2.0.102_ARM.dmg" length="44293572" type="application/octet-stream" sparkle:edSignature="KfXWh8Z7HkwesiybMEJNiaWaDHGaLOfMj1pQKWAXC8CRufAZoLVZwns+hYxQypd66DSehHbK2cHZj/Kh/UtZCQ=="></enclosure>
+            <enclosure url="https://github.com/Atu96/simglobe-releases/releases/download/v2.0.103/SIMGlobe_Mail_QR_v2.0.103_ARM.dmg" length="44516570" type="application/octet-stream" sparkle:edSignature="m4sTy94lyd17nJWSjVE0G/RVkXu8OSeYwyDjoiXobaz78zNmkvDpPEXP4mvR2yzBb/fWMy4vVCHiF8zhQTweAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: BVWwF+659/929JZXvu6/BwZwAkvLFVn67vcN7CVtWBklTx4ZXGFzPHkgVtZjByWi7Osy3NTSgTPgcuJZPxDtDg==
+edSignature: 5eqwvDqQOXdS3Jf/s1f/SH7uqfCOReVWNZRygqHuI36tjYaxsqznyti8KL4mCXrZYPaOc2FhvmMIUkaXTKPrAw==
 length: 1162
 -->

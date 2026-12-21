@@ -4,15 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>SIMGlobe_Mail QR</title>
         <item>
-            <title>2.0.102</title>
-            <pubDate>Mon, 21 Dec 2026 09:24:29 +0700</pubDate>
-            <sparkle:version>2.0.102</sparkle:version>
-            <sparkle:shortVersionString>2.0.102</sparkle:shortVersionString>
+            <title>2.0.103</title>
+            <pubDate>Mon, 21 Dec 2026 10:28:34 +0700</pubDate>
+            <sparkle:version>2.0.103</sparkle:version>
+            <sparkle:shortVersionString>2.0.103</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/Atu96/simglobe-releases/releases/download/v2.0.102/SIMGlobe_Mail_QR_v2.0.102_Intel.dmg" length="73867550" type="application/octet-stream" sparkle:edSignature="AIV8CXXyi6jiYvctUSPILehgsn40GCrMPsr+ZueFxiT5EHq9LlNWrnCb1AfREzybtatlfzZeCwaE0oyJOlypDg=="></enclosure>
+            <enclosure url="https://github.com/Atu96/simglobe-releases/releases/download/v2.0.103/SIMGlobe_Mail_QR_v2.0.103_Intel.dmg" length="74318843" type="application/octet-stream" sparkle:edSignature="54dQrIrTMmphdKrq2WuEhU93kkw13txp3rFcNiOFjHhqxcI6ZoA8ff2zj9roH2goc24sXVd6+paSfG/2Y+KeBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 3J/8q3GGyxALUTintz2mrLIh4bygbTilYeyJpXUDYQioYKbaYZN5vqvdUPOhw31RrdSLbtbaGph4le0Xx/D2Bg==
+edSignature: i+5+8QXDgBYid9zTsks3cANURTdZtJ3+LZvRK2ET5x5AajLqIf2eGzPVPsYPhTLLfSU/860jTOA7B5TTngPWAg==
 length: 1085
 -->
